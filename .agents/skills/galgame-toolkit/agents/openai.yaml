@@ -1,0 +1,4 @@
+interface:
+  display_name: "Galgame 游戏与汉化工具"
+  short_description: "查找游戏下载入口与汉化补丁，制作中文补丁并提取游戏资源"
+  default_prompt: "使用 $galgame-toolkit 查找这部游戏和适配的汉化补丁，找不到补丁时从本地原文制作简体中文补丁。"
